@@ -19,3 +19,23 @@ Wireshark (Capturing the Packet)
 ![image](https://github.com/NANDITHA90/IP-LAB-10/assets/85455463/f2a8d0df-c314-4de5-9ad8-6760d94e0d04)
 
 
+2 way communication with RSA
+
+![image](https://github.com/NANDITHA90/IP-LAB-10/assets/85455463/9429bdee-a4ad-494d-a1c3-61dd49c3ba8d)
+
+from Source port : 54321
+to destination port : 60420
+![image](https://github.com/NANDITHA90/IP-LAB-10/assets/85455463/0d9be4d3-b8ea-4a76-ba58-d8045f70eafa)
+
+from port : 60420
+to port : 54321 
+![image](https://github.com/NANDITHA90/IP-LAB-10/assets/85455463/87480501-3c7d-48a8-8a5c-6cb512e62fb1)
+
+
+
+![image](https://github.com/NANDITHA90/IP-LAB-10/assets/85455463/7ffd6a24-55cd-4a4d-9cce-c887ce361c9a)
+![image](https://github.com/NANDITHA90/IP-LAB-10/assets/85455463/c7655cd0-3ccb-419a-9ec8-631d389e5a0a)
+
+capturing the packets 
+![image](https://github.com/NANDITHA90/IP-LAB-10/assets/85455463/6245c1c3-0fa2-4fad-a0ac-932d3b07a218)
+![image](https://github.com/NANDITHA90/IP-LAB-10/assets/85455463/d92c5764-b06b-4fc5-b8a6-50e4ff1023fd)
