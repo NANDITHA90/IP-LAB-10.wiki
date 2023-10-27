@@ -3,70 +3,70 @@
 
 Server.py
 
-`import time
+`import time`
 
-import socket
+`import socket`
 
-import sys
+`import sys`
 
-print("\nWelcome to Chat Room\n")
+`print("\nWelcome to Chat Room\n")`
 
-print("Initialising....\n")
+`print("Initialising....\n")`
 
-time.sleep(1)
+`time.sleep(1)`
 
-s = socket.socket()
+`s = socket.socket()`
 
-host = socket.gethostname()
+`host = socket.gethostname()`
 
-ip = socket.gethostbyname(host)
+`ip = socket.gethostbyname(host)`
 
-port = 7777
+`port = 7777`
 
-s.bind((host, port))
+`s.bind((host, port))`
 
-print(host, "(", ip, ")\n")
+`print(host, "(", ip, ")\n")`
 
-name = input("Enter your name: ")
+`name = input("Enter your name: ")`
 
-s.listen(1)
+`s.listen(1)`
 
-print("\nWaiting for incoming connections...\n")
+`print("\nWaiting for incoming connections...\n")`
 
-conn, addr = s.accept()
+`conn, addr = s.accept()`
 
-print("Received connection from ", addr[0], "(", addr[1], ")\n")
+`print("Received connection from ", addr[0], "(", addr[1], ")\n")`
 
-s_name = conn.recv(1024)
+`s_name = conn.recv(1024)`
 
-s_name = s_name.decode()
+`s_name = s_name.decode()`
 
-print(s_name, "has connected to the chat room\nEnter [e] to exit chat room\n")
+`print(s_name, "has connected to the chat room\nEnter [e] to exit chat room\n")`
 
-conn.send(name.encode())
+`conn.send(name.encode())`
 
-while True:
+`while True:`
 
-message = input("Me : ")
+`message = input("Me : ")`
 
-if message == "[e]":
+`if message == "[e]":`
 
-message = "Left chat room!"
+`message = "Left chat room!"`
 
-conn.send(message.encode())
+`conn.send(message.encode())`
 
-print("\n")
+`print("\n")`
 
-break
+`break`
 
-conn.send(message.encode())
+`conn.send(message.encode())`
 
-message = conn.recv(1024)
+`message = conn.recv(1024)`
 
-message = message.decode()
+`message = message.decode()`
 
-print(s_name, ":", message)
-`
+`print(s_name, ":", message)`
+
 
 **OUTPUT :**
 ![image](https://github.com/NANDITHA90/IP-LAB-10/assets/85455463/2be4c520-ec43-4979-87b6-5b85942af1bc)
