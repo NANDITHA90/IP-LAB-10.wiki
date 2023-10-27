@@ -13,11 +13,9 @@ Wireshark (Capturing the Packet)
 ![image](https://github.com/NANDITHA90/IP-LAB-10/assets/85455463/ae46b9db-2fa7-47f4-bfdf-93a4808dac0b)
 
 
-
+1 Client-Server interaction with RSA Encryption :
 ![image](https://github.com/NANDITHA90/IP-LAB-10/assets/85455463/7e9f571f-ce8d-4d89-99ab-37df51661e70)
 ![image](https://github.com/NANDITHA90/IP-LAB-10/assets/85455463/33962cb3-56f7-4358-be59-04b62052b917)
-
-
 ![image](https://github.com/NANDITHA90/IP-LAB-10/assets/85455463/f2a8d0df-c314-4de5-9ad8-6760d94e0d04)
 
 
